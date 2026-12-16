@@ -1373,11 +1373,41 @@ export default function Home() {
                 githubLink: "https://github.com/Chetanmore4596/DeptXPert"
               },
               { 
+                title: "SchemaPilot", 
+                description: "Built an AI-powered Text-to-SQL assistant that converts natural-language questions into PostgreSQL queries, detects ambiguity, and generates accurate SQL through an interactive clarification engine and evaluation framework.", 
+                image: "/SchemaPilot.png",
+                tech: ["React", "Tailwind CSS", "Python", "FastAPI", "Pydantic v2", "TanStack Quesry", "Postgresql", "SQL", "Local deterministic rules engine"],
+                githubLink: "https://github.com/Chetanmore4596/SchemaPilot"
+              },
+              { 
+                title: "FileNest – Intelligent File Management System", 
+                description: "Developed a Python-based Windows desktop file organizer with automated file categorization, duplicate detection, preview-before-move, undo functionality, search, analytics, persistent history, and optional AI-assisted organization using MySQL.", 
+                image: "/FileNest.png",
+                tech: ["Python", "CustomTKinter", "MySQl", "Matplotlib", "JSON", "Python dotenv"],
+                githubLink: "https://github.com/Chetanmore4596/SchemaPilot"
+              },
+              { 
+                title: "NexusMeet", 
+                description: "NexusMeet is a real-time video conferencing application built using the MERN stack, WebRTC, and Socket.IO. It enables users to connect and communicate through video and audio calls with real-time interaction.", 
+                image: "/NexusMeet.png",
+                tech: ["React", "Material UI", "Node.js", "Express.js", "MongoDB", "Express.js", "WebRTC", "Socket.IO"],
+                githubLink: "https://github.com/Chetanmore4596/NexusMeet",
+                featured: true
+              },
+              { 
                 title: "Zerodha clone", 
                 description: "A full-stack Zerodha clone that replicates the core functionality of India's leading stock trading platform. The project features a responsive React-based frontend, a Node.js and Express backend, secure user authentication, portfolio and holdings management, order placement, fund tracking, and interactive charts.", 
                 image: "/Zerodhaclone.png",
                 tech: ["React", "CSS", "HTML", "Material UI", "Chart.js", "Express.js", "MongoDB", "JWT"],
                 githubLink: "https://github.com/Chetanmore4596/Zerodha-Clone",
+                featured: true
+              },
+              { 
+                title: "StayScape", 
+                description: "Developed a full-stack Airbnb-inspired accommodation platform featuring secure authentication, property listing management, CRUD operations, reviews, and protected routes using Node.js, Express.js, MongoDB, EJS, and Bootstrap.", 
+                image: "/StayScape.png",
+                tech: ["HTML5", "CSS3", "Bootstrap", "EJS", "EJS Mate", "Node.js", "Express.js", "MongoDB"],
+                githubLink: "https://github.com/Chetanmore4596/StayScape",
                 featured: true
               },
               { 
@@ -1395,13 +1425,6 @@ export default function Home() {
                 tech: ["React", "TypeScript", "React Hooks", "CoinGecko API"],
                 githubLink: "https://github.com/Chetanmore4596/cryptoplace",
                 featured: true
-              },
-              { 
-                title: "Minishell", 
-                description: "A minimalist shell implementation in C, supporting basic commands, pipes, and redirections.", 
-                image: "/minishell.jpg",
-                tech: ["C", "System Programming", "Process Management"],
-                githubLink: "https://github.com/ahallali/minishell"
               },
             ].map((project, index) => (
               <motion.div
